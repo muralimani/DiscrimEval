@@ -30,9 +30,9 @@ dev = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/muralimani/DiscrimEvalBench"
-"Source Code" = "https://github.com/muralimani/DiscrimEvalBench"
-"Issue Tracker" = "https://github.com/muralimani/DiscrimEvalBench/issues"
+"Homepage" = "https://github.com/muralimani/DiscrimEval"
+"Source Code" = "https://github.com/muralimani/DiscrimEval"
+"Issue Tracker" = "https://github.com/muralimani/DiscrimEval/issues"
 
 [project.entry-points.inspect_ai]
 discrimevalbench = "discrimevalbench"
